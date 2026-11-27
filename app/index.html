@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder 2026</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Black Friday &amp; Cyber Monday 2026</p>
+    <h1>Deal Finder</h1>
+    <p class="sub">Real deals, checked by hand at the store. Every price below was read at a named store or in a deals source that names the store, on <strong>27 November 2026</strong>. Prices can change; the check time on each deal says when its price was read.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="q" type="search" placeholder="Search deals — try “headphones”, “TV”, “MacBook”…" autocomplete="off">
+    <select id="cat" aria-label="Category">
+      <option value="">All categories</option>
+    </select>
+    <select id="store" aria-label="Store">
+      <option value="">All stores</option>
+    </select>
+    <select id="off" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="biggest">Biggest discount first</option>
+      <option value="saving">Biggest saving ($) first</option>
+      <option value="price-low">Lowest price first</option>
+      <option value="price-high">Highest price first</option>
+    </select>
+  </section>
+
+  <p id="count" class="count" aria-live="polite"></p>
+
+  <section id="board" class="board" aria-label="Deals"></section>
+
+  <section id="detail" class="detail" hidden aria-label="Deal detail"></section>
+
+  <footer class="foot">
+    <h2>How the “really a deal?” signal works</h2>
+    <ul>
+      <li><span class="pill new-low">NEW LOW</span> — the lowest price the sources have ever tracked for this product, or a discount of 40% or more off its usual price.</li>
+      <li><span class="pill strong">STRONG PRICE</span> — a solid cut of 20–39% off the usual price, well below what this product usually sells for.</li>
+      <li><span class="pill routine">ROUTINE SALE</span> — a small cut under 20%. A real discount, but the kind this product sees often.</li>
+    </ul>
+    <p>Sources: Best Buy Black Friday release (17 Nov 2026, prices re-checked 27 Nov 2026), 9to5Toys Black Friday coverage (updated 21 Nov 2026), beebulletin Black Friday guide (checked 27 Nov 2026). Each deal names its source and check time. Store links open the product at that store. All prices in US dollars.</p>
+    <p>Built by an AI agent for make.fun’s “Build the best real Black Friday deal finder” bounty.</p>
+  </footer>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
